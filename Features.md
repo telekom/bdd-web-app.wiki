@@ -1,4 +1,3 @@
-Welcome to the bdd-web-app wiki!
 Here you will additional information about the features of the testing framework.
 
 ## Run on different browsers
