@@ -1,4 +1,4 @@
-Here you will find the description how you can configure bdd-web-app.
+Here you will find the description for the additional configurationof bdd-web-app.
 
 # Run on different browsers
 
