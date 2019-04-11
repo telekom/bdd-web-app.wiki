@@ -1,6 +1,6 @@
 # Browser
 
-The default for BDD-Web-App is Google Chrome. You can download it here: https://www.google.de/chrome/.
+The default for BDD-Web-App is Google Chrome. You can download it here: https://www.google.de/chrome.
 
 If you don't want to install Chrome, you can use another common Browser or use the integrated Headless-Browser. 
 Please have a look at [Additional-Configuration](https://github.com/telekom/bdd-web-app/wiki/Additional-Configuration ) how you can configure this.
