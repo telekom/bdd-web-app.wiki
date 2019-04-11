@@ -5,7 +5,7 @@ Here you will find the description for the additional configurationof bdd-web-ap
 The default browser is google chrome. 
 If you want to use another browser set the system parameter: `browser=[BROWSER]`.
 
-Supported browsers are: Firefox, Chrome, Edge, Internet Explorer (IE), Opera and Safari.
+Supported browsers are: HtmlUnit (Headless), Firefox, Chrome, Edge, Internet Explorer (IE), Opera and Safari.
 E.g. if you want to test with firefox you can use this VM-Parameter: `-Dbrowser=firefox`.
 
 ## Portable browser
