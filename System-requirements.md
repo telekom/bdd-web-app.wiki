@@ -27,4 +27,4 @@ If you use IntelliJ, you can use the integrated Maven version. Maven is only nec
 
 If you just want to integrate the test-framework into you test-project, you can use many other build automation tools like Gradle.
 You can get a look about the different BDD-web-app-artifacts for the different build automation tools here:
-https://search.maven.org/artifact/de.telekom.test/bdd-web-app/1.2/jar
+https://search.maven.org/artifact/de.telekom.test/bdd-web-app/1.3/jar
