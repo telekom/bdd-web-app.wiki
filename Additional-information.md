@@ -29,8 +29,8 @@ Within a story, you can write a step that restarts the browser. But if you want 
 
 ### Restart browser before scenario for all features or stories
 
-`CustomizingStories customizingStories = applicationContext.getBean(CustomizingStories.class);`
-`storyClasses.setRestartBrowserBeforeScenarioForAllStories(true); `
+`CustomizingStories customizingStories = applicationContext.getBean(CustomizingStories.class);
+storyClasses.setRestartBrowserBeforeScenarioForAllStories(true); `
 
 ### Restart browser before scenario for features or single story
 
