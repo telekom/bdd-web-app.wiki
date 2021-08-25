@@ -67,4 +67,12 @@ CustomizingStories customizingStories = applicationContext.getBean(CustomizingSt
 customizingStories.setRestartBrowserBeforeScenarioBaseType(YourAbstractRestartBeforeEachScenarioStory.class);
 ```
 
+## Test levels: Execute a subset of the test in a higher environment
 
+**Solution in Cucumber**
+
+Cucumber supports by default the execution of subsets in different environments with tags: https://cucumber.io/docs/cucumber/api/#tags.
+
+**Solution in Cucumber**
+
+For JBehave there is a specific solution in bdd-web-app. Just check this page: https://github.com/telekom/bdd-web-app/wiki/Test-level.
