@@ -35,6 +35,7 @@ Within a story, you can write a step that restarts the browser. But if you want 
 ### Restart browser before scenario for features or single story
 
 **Way in Cucumber**
+
 `@restartBrowserBeforeScenario`
 `Feature: Clean session before scenario`
   `As a framework user`
@@ -48,6 +49,7 @@ Within a story, you can write a step that restarts the browser. But if you want 
     `Then the reservation page is shown`
 
 **Way in JBehave**
+
 `@RestartBrowserBeforeScenario`
 `public class YourStory extends YourAbstractStory {`
 `}`
