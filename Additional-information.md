@@ -36,7 +36,7 @@ storyClasses.setRestartBrowserBeforeScenarioForAllStories(true);
 
 ### Restart browser before scenario for features or single story
 
-**Way in Cucumber**
+**Solution in Cucumber**
 
 ```
 @restartBrowserBeforeScenario
@@ -52,7 +52,7 @@ Feature: Clean session before scenario
     Then the reservation page is shown
 ```
 
-**Way in JBehave**
+**Solution in JBehave**
 
 ```
 @RestartBrowserBeforeScenario
