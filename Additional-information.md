@@ -17,29 +17,45 @@ If you use another IDE like Eclipse, you probably need plugins for Lombok and JB
 
 BDD-web-app uses Maven for build automation by default. If you use the latest IntelliJ version, you can use the integrated Maven.
 
-If you just want to integrate the test framework into your test project, you can use many other build automation tools like Gradle. You can get a look at the different BDD-web-app-artifacts for the different build automation tools here: https://search.maven.org/artifact/de.telekom.test/bdd-web-app/2.0/jar
+If you want to integrate the test framework into your test project, you can use many other build automation tools like Gradle. You can get a look at the different BDD-web-app artifacts for the different build automation tools here: https://search.maven.org/artifact/de.telekom.test/bdd-web-app/2.0/jar.
 
 # Special features
 
-## Restart browser before scenario
+## Restart browser before the scenario execution
 
-By default, the browser is restarted before each story. This should then delete all cookies so that the stories do not overlap there.
+By default, the browser is restarted before each story. Caused by this behavior, all cookies will be deleted so that the stories do not overlap there.
 
-Within a story, you can write a step that restart the browser. But if you want to restart always before a scenario, this can be also configured by bdd-web-app. For that there are different possibilities.
+Within a story, you can write a step that restarts the browser. But if you want to restart always before a scenario, this can also be configured in three different ways.
 
-Restart browser before scenario for all stories
+### Restart browser before scenario for all features or stories
 
-CustomizingStories customizingStories = applicationContext.getBean(CustomizingStories.class);
-storyClasses.setRestartBrowserBeforeScenarioForAllStories(true); 
+`CustomizingStories customizingStories = applicationContext.getBean(CustomizingStories.class);`
+`storyClasses.setRestartBrowserBeforeScenarioForAllStories(true); `
 
-Restart browser before scenario for story base types
+### Restart browser before scenario for features or single story
 
-CustomizingStories customizingStories = applicationContext.getBean(CustomizingStories.class);
-customizingStories.setRestartBrowserBeforeScenarioBaseType(YourAbstractRestartBeforeEachScenarioStory.class);
+**Way in Cucumber**
+`@restartBrowserBeforeScenario`
+`Feature: Clean session before scenario`
+  `As a framework user`
+  `I would like to write test steps for every test level`
+  `to reuse test steps on different environments`
 
-Restart browser before scenario for single story
+  `Scenario: Successful login`
+    `Given registered user as user`
+    `And the opened login page`
+    `When the user logs in with $user.username $user.password`
+    `Then the reservation page is shown`
 
-@RestartBrowserBeforeScenario
-public class YourStory extends YourAbstractStory {
-}
+**Way in JBehave**
+`@RestartBrowserBeforeScenario`
+`public class YourStory extends YourAbstractStory {`
+`}`
+
+### Restart browser before scenario for story base types (JBehave only)
+
+`CustomizingStories customizingStories = applicationContext.getBean(CustomizingStories.class);`
+`customizingStories.setRestartBrowserBeforeScenarioBaseType(YourAbstractRestartBeforeEachScenarioStory.class);`
+
+
 
