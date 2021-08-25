@@ -29,35 +29,42 @@ Within a story, you can write a step that restarts the browser. But if you want 
 
 ### Restart browser before scenario for all features or stories
 
-> CustomizingStories customizingStories = applicationContext.getBean(CustomizingStories.class);
-> storyClasses.setRestartBrowserBeforeScenarioForAllStories(true); 
+```
+CustomizingStories customizingStories = applicationContext.getBean(CustomizingStories.class);
+storyClasses.setRestartBrowserBeforeScenarioForAllStories(true); 
+```
 
 ### Restart browser before scenario for features or single story
 
 **Way in Cucumber**
 
-> @restartBrowserBeforeScenario
-> Feature: Clean session before scenario
->   As a framework user
->   I would like to write test steps for every test level
->   to reuse test steps on different environments
+```
+@restartBrowserBeforeScenario
+Feature: Clean session before scenario
+  As a framework user
+  I would like to write test steps for every test level
+  to reuse test steps on different environments
 
->   Scenario: Successful login
->     Given registered user as user
->     And the opened login page
->     When the user logs in with $user.username $user.password
->     Then the reservation page is shown
+  Scenario: Successful login
+    Given registered user as user
+    And the opened login page
+    When the user logs in with $user.username $user.password
+    Then the reservation page is shown
+```
 
 **Way in JBehave**
 
-> @RestartBrowserBeforeScenario
-> public class YourStory extends YourAbstractStory {
-> }
+```
+@RestartBrowserBeforeScenario
+public class YourStory extends YourAbstractStory {
+}
+```
 
 ### Restart browser before scenario for story base types (JBehave only)
 
-> CustomizingStories customizingStories = applicationContext.getBean(CustomizingStories.class);
-> customizingStories.setRestartBrowserBeforeScenarioBaseType(YourAbstractRestartBeforeEachScenarioStory.class);
-
+```
+CustomizingStories customizingStories = applicationContext.getBean(CustomizingStories.class);
+customizingStories.setRestartBrowserBeforeScenarioBaseType(YourAbstractRestartBeforeEachScenarioStory.class);
+```
 
 
