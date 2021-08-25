@@ -1,13 +1,4 @@
-Here you will find additional information on the testing framework.
-
-# Browser support
-
-The default for BDD-Web-App is Google Chrome. 
-If you don't want to use a different browser you can you the VM-argument: "-Dbrowser={browser}".
-Supported and tested browsers are:
-* chrome
-* firefox
-* htmlunit
+Here you will find additional technical information and special features on the testing framework.
 
 ## Requirements
 
@@ -18,7 +9,7 @@ BDD-Web-App requires the Java-JDK in Version 11. The recommended JDK for BDD-web
 ### IDE
 
 The recommended IDE for BDD-Web-App and the demo project is IntelliJ. 
-For Cucumber you can start directly. For JBehave this Plugin is recommended: JBehave Support (https://plugins.jetbrains.com/plugin/7268-jbehave-support).
+For Cucumber, you can start directly. For JBehave, this Plugin is recommended: JBehave Support (https://plugins.jetbrains.com/plugin/7268-jbehave-support).
 
 If you use another IDE like Eclipse, you probably need plugins for Lombok and JBehave too. Please let me know which plugins work fine for you.
 
