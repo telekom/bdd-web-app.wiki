@@ -75,4 +75,4 @@ Cucumber supports by default the execution of subsets in different environments 
 
 **Solution in Cucumber**
 
-For JBehave there is a specific solution in bdd-web-app. Just check this page: https://github.com/telekom/bdd-web-app/wiki/Test-level.
+For JBehave there is a specific solution in bdd-web-app. Just check this page: https://github.com/telekom/bdd-web-app/wiki/Test-level-for-JBehave.
